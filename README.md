@@ -4,7 +4,7 @@
 
 ## Overview
 
-This educational software project explores exact sequence searching using fundamental algorithms studied in BIOI607 (Data Structures and Algorithms for Bioinformatics). The implementations and tests were developed during portfolio preparation to demonstrate the course concepts; they are not presented as original submitted assignment files.
+This educational software project explores exact sequence searching using fundamental algorithms studied in BIOI607 (Data Structures and Algorithms for Bioinformatics). 
 
 ## Methods
 
